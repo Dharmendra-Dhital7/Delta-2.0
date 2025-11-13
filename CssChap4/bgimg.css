@@ -1,0 +1,9 @@
+#div {
+    width: 600px;
+    height: 400px;
+    background-color: #7aaB74;
+    margin: 10px auto;
+    background-image: url(bg\ img.avif);
+    background-size: cover;
+    color: white;
+}

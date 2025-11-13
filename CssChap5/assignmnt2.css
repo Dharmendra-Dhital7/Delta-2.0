@@ -1,0 +1,29 @@
+#navbar {
+    height: 8vh;
+    width: 90vw;
+    border: 2px solid seagreen;
+    /* background-color: pink; */
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: center;
+    box-shadow: 0 4px 8px gray;
+    transition: 1s;
+    padding-left: 10px;
+}
+
+.option {
+    height: 50px;
+    width: 80px;
+    margin-left: 5px;
+    font-size: 3vw;
+    line-height: 50px;
+}
+
+.option:hover {
+    /* font-size: 30px; */
+    color: orangered;
+    transform: translate(8px);
+    cursor: pointer;
+}

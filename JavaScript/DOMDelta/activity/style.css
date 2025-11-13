@@ -1,0 +1,26 @@
+body{
+    text-align: center;
+}
+
+/* button{
+    color: whitesmoke;
+} */
+
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border: 2px solid black;
+   margin-top: 10px;
+}
+
+
+div{
+    height: 100px;
+    width: 500px;
+    border: 2px solid black;
+    margin: auto;
+  
+    
+}

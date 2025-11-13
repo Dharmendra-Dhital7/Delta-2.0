@@ -1,0 +1,22 @@
+/* Qs1 CSS */
+
+.container {
+    height: 400px;
+    width: 400px;
+    border: 5px solid aquamarine;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    text-align: center;
+    align-items: center;
+}
+
+.box {
+    height: 100px;
+    width: 100px;
+    border: 5px solid black;
+    border-radius: 15px;
+    background-color: gray;
+    font-size: 50px;
+}

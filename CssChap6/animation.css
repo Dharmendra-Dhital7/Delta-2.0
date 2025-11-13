@@ -1,0 +1,56 @@
+html,
+body {
+    background-color: gray;
+}
+
+.box {
+    height: 100px;
+    width: 80px;
+    /* width: 400px;  original width*/
+    background-color: #035550;
+    animation-name: width;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    /* animation: width 3s ease-in 0s infinite alternate; */
+    color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    margin: 10px auto;
+    padding: 50px;
+}
+
+@keyframes width {
+    form {
+        width: 0px;
+        color: white;
+        font-size: 10px;
+        border-color: #035550;
+    }
+    to {
+        width: 400px;
+        color: #9442d8;
+        font-size: 40px;
+        background-color: rgb(54, 148, 235);
+    }
+}
+
+@keyframes fontAnimation {
+    0% {
+        font-size: 20px;
+    }
+    100% {
+        font-size: 60px;
+    }
+}
+
+@keyframes colorAnimate {
+    from {
+        color: white;
+    }
+    to {
+        color: #9442d8;
+    }
+}

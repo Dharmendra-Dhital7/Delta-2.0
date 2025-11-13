@@ -1,0 +1,45 @@
+h1 {
+    background-color: burlywood;
+    border: 2px solid black;
+}
+
+@media(width:400px) {
+    /*  When width of h1 exactly becomes 400px then following changes will be occurred */
+    h1 {
+        background-color: red;
+        color: #fff;
+    }
+    /* div {
+        height: 50px;
+        width: 50px;
+        background-color: aquamarine;
+    } */
+}
+
+@media (min-width:350px) {
+    h1 {
+        background-color: aquamarine;
+        color: blue;
+    }
+}
+
+@media (max-width:300px) {
+    h1 {
+        background-color: blue;
+        color: #fff;
+    }
+}
+
+@media (min-width:300px) and (max-width:450px) {
+    h1 {
+        background-color: blueviolet;
+        color: whitesmoke;
+    }
+}
+
+@media (orientation:portrait) {
+    h1 {
+        background-color: brown;
+        color: white;
+    }
+}

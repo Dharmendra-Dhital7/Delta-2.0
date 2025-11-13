@@ -1,0 +1,18 @@
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: cadetblue;
+}
+.one{
+    background-color: coral;
+    position: relative; /* we should give position property to set the z-indes*/
+   z-index:-1;
+}
+
+.two{
+    background-color: rgb(166, 153, 137);
+    position: relative;
+    bottom: 50px;
+    z-index: 0;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Emmet abbreviation and snippet expansions are enabled by default in html , haml , pug , slim , jsx , xml , xsl , css , scss , sass , less and stylus files, -->
+
+
+    <!--1) Parents child emmet:  we can give emmet as p>div & its output is below  -->
+    <!-- p>div -->
+    <p>
+        <div></div>
+    </p>
+    <!--This is the emmet of p>div :- parent child emmet.-->
+
+    <!-- This is another emmet of main>div>ul>li : this is parent child emmet -->
+    <main>
+        <div>
+            <ul>
+                <li></li>
+            </ul>
+        </div>
+    </main>
+
+
+
+    <!--2) Siblings emmet(+) = siblings means vai baine i.e tags at same stage of hierarchy.-->
+    <p>
+        <!-- p>div+img   =  div and img are siblings so that they are on the same stages.-->
+        <div></div>
+        <img src="" alt="">
+    </p>
+
+    <!--3)  Multiplication emmet: 
+    used to create large list at a time-->
+    <!--div>nav>li*5 = from this we can create 5 li tags inside nav and ul tag at a single time.-->
+    <div>
+        <nav>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </nav>
+    </div>
+
+
+</body>
+
+</html>

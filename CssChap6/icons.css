@@ -1,0 +1,11 @@
+
+.pass{
+    display: flex;
+    /* position: relative; */
+}
+
+.material-symbols-outlined{
+    position: relative;
+    right: 24px;
+    opacity: 0.5;
+}

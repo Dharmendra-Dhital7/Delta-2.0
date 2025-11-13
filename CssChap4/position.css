@@ -1,0 +1,36 @@
+.div {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: blue;
+    display: inline-block;
+    margin: 10px;
+}
+
+#static {
+    background-color: red;
+    position: static;
+    top: 100px;
+    left: 100px;
+}
+
+#relative {
+    background-color: yellow;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+#absolute {
+    background-color: green;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+
+#fixed {
+    background-color: magenta;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}
